@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SigmaOS XP Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Desktop Environment -->
+  <div id="desktop">
+    <div class="desktop-icon" onclick="WindowManager.openWindow('notes')">
+      <div class="icon-img">📝</div>
+      <span>Notepad</span>
+    </div>
+    <div class="desktop-icon" onclick="WindowManager.openWindow('terminal')">
+      <div class="icon-img">💻</div>
+      <span>Terminal</span>
+    </div>
+    <div class="desktop-icon" onclick="WindowManager.openWindow('calc')">
+      <div class="icon-img">🧮</div>
+      <span>Calculator</span>
+    </div>
+    <div class="desktop-icon" onclick="WindowManager.openWindow('paint')">
+      <div class="icon-img">🎨</div>
+      <span>Paint</span>
+    </div>
+  </div>
+
+  <!-- Taskbar -->
+  <div id="taskbar">
+    <div id="start-btn" onclick="WindowManager.toggleStartMenu()">
+      <div class="start-flag">❖</div>
+      <span>start</span>
+    </div>
+
+    <!-- Taskbar Running & Pinned Apps -->
+    <div id="taskbar-apps"></div>
+
+    <div id="systray">
+      <span id="clock">00:00 AM</span>
+    </div>
+  </div>
+
+  <!-- Start Menu -->
+  <div id="start-menu" class="hidden">
+    <div class="start-header">
+      <div class="avatar">🗿</div>
+      <span class="username">Sigma User</span>
+    </div>
+    <div class="start-body">
+      <div class="start-item" onclick="WindowManager.openWindow('notes'); WindowManager.toggleStartMenu();">📝 Notepad</div>
+      <div class="start-item" onclick="WindowManager.openWindow('terminal'); WindowManager.toggleStartMenu();">💻 Terminal</div>
+      <div class="start-item" onclick="WindowManager.openWindow('calc'); WindowManager.toggleStartMenu();">🧮 Calculator</div>
+      <div class="start-item" onclick="WindowManager.openWindow('paint'); WindowManager.toggleStartMenu();">🎨 Paint</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
